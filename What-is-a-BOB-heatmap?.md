@@ -1,4 +1,4 @@
-When testing BOB it became clear that BOB didn't miss a thing moving in the sky :smirk: so at the end of a day a large amount of recordings might need to be reviewed. As a result the BOB team wanted to a design a method to quickly assess recordings of events captured by BOB. This led to the development of The BOB 'heatmap'. 
+When testing BOB it became clear that BOB didn't miss a thing moving in the sky :smirk: so at the end of a day a large amount of recordings might need to be reviewed. As a result the BOB team wanted to a design a method to quickly assess recordings of events captured by BOB :mag_right: This led to the development of The BOB 'heatmap' :fire:
 
 Yes we acknowledge that 'heatmap' is probably the wrong term for what you see, but as you've probably realised by now we are really bad a naming things.
 

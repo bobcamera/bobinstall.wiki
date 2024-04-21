@@ -1,4 +1,4 @@
-We've built a little command line tool to configure BOB. It is running automatically during setup and install of BOB. However, you can run it again by navigating to the top level of the BOB install directory and running: 
+We've built a little command line tool to help configure BOB. It is run automatically during setup and install of BOB. However, you can run it again any time by navigating to the top level of the BOB install directory and running: 
 
 `./config.sh `
 

@@ -4,7 +4,7 @@ Yes we acknowledge that 'heatmap' is probably the wrong term for what you see, b
 
 The heatmap is a representation of what is tracked during the event. In the following heatmap you will see that two birds have been tracked. From this we can see the trajectory each bird took (the small circle at the start of each line indicates the start of the trajectory line).
 
-Also in the heatmap we include what was moving at each frame of video in white so you can clearly see from the plot these were indeed birds :bird:. From this representation you should be able to make a quick assessment on whether this recording might be interesting for you to review in more detail or not.
+Also in the heatmap we include what was moving at each frame of video in white so you can clearly see from their outline in the plot these were indeed birds :bird: From this representation you should be able to make a quick assessment on whether this recording might be interesting for you to review in more detail or not.
 
 ![image](https://github.com/bobcamera/bobinstall/assets/2994774/9571adea-1912-46a7-9021-1ac57bb605d9)
 

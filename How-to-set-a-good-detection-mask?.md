@@ -4,6 +4,6 @@ In the bad example that follows from our test camera you can see a detection mas
 
 Given less than half the frame is not sky Bob will cleverly skip these pixels and will not feed them into the image processing pipeline saving some of those precious CPU cycles for more important tasks, like tracking actual flying objects. So, when setting up Bob, remember: the sky's the limit, but the ground is off-limits! 🌌
 
-Please not you should only need to do this once unless you change the frame size setting / resolution on your camera
+Please note you should only need to make a detection mask once, unless you change the frame size setting / resolution on your camera
 
 ![mask](https://github.com/bobcamera/bobinstall/assets/2994774/5fa6c3e0-e8f1-40b2-a354-bed4738f06ca)

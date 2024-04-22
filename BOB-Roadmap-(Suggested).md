@@ -6,6 +6,8 @@
 
 1. Multi Camera Support
    1. Support multiple AllSky cameras
+      1. ROS
+      2. Web UI
 2. PTZ
    1. Automatically calibrate PTZ and AllSky
    1. Control PTZ camera using ONVIF

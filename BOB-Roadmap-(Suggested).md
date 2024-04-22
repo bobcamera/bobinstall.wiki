@@ -1,3 +1,7 @@
+# BOB Roadmap (only as a guide or suggestion for the moment) 
+
+This should definitely be viewed as only a start and very much still work in progress and in no way definitive.
+
 1. Multi Camera Support
    1. Support multiple AllSky cameras
 1. PTZ

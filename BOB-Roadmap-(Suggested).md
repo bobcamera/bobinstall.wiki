@@ -1,0 +1,12 @@
+1. Multi Camera Support
+   1. Support multiple AllSky cameras
+1. PTZ
+   1. Automatically calibrate PTZ and AllSky
+   1. Control PTZ camera using ONVIF
+   1. Decide on what track to intercept
+   1. Steer PTZ camera to target interception point
+   1. Offload tracking to PTZ camera processing
+   1. Center target in screen and maintain centering
+   1. Zoom in while continuing to keep target centered
+1. Classification
+   1. Identify targets to exclude or ignore

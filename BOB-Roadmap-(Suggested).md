@@ -14,7 +14,7 @@
    1. [Bob User Interface (v2): UI Control PTZ from Fisheye Image onclick](https://github.com/bobcamera/bobcamera/issues/104)
    1. [Bob User Interface (v2): UI Control PTZ](https://github.com/bobcamera/bobcamera/issues/103)
    1. [Bob_Motioncontrol (v2): Creation of a Reachability test and trajectory selector for centering](https://github.com/bobcamera/bobcamera/issues/100)
-3. Classification
+3. [Classification](https://github.com/bobcamera/bobcamera/issues/37)
    1. Identify targets to exclude or ignore
 4. Additional sensors
    1. GPS

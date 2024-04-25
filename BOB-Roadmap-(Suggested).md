@@ -12,7 +12,7 @@
    1. Automatically calibrate PTZ and AllSky
    1. Control PTZ camera using ONVIF
    1. Decide on what track to intercept
-   1. (Steer PTZ camera to target interception point)[https://github.com/bobcamera/bobcamera/issues/111]
+   1. [Steer PTZ camera to target interception point](https://github.com/bobcamera/bobcamera/issues/111)
    1. Offload tracking to PTZ camera processing
    1. Center target in screen and maintain centering
    1. Zoom in while continuing to keep target centered

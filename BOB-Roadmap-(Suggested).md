@@ -20,3 +20,4 @@
    1. Identify targets to exclude or ignore
 4. Additional sensors
    1. GPS
+   1. Magnetometer

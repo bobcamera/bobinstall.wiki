@@ -6,16 +6,14 @@
 
 1. Multi Camera Support
    1. Support multiple AllSky cameras
-      1. ROS
-      2. Web UI
 2. PTZ
-   1. Automatically calibrate PTZ and AllSky
-   1. Control PTZ camera using ONVIF
-   1. Decide on what track to intercept
-   1. [Steer PTZ camera to target interception point](https://github.com/bobcamera/bobcamera/issues/111)
-   1. Offload tracking to PTZ camera processing
-   1. Center target in screen and maintain centering
-   1. Zoom in while continuing to keep target centered
+   1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)
+   1. [PTZ Centering Feature (v2): Indicate Selected Track on Fisheye Frame](https://github.com/bobcamera/bobcamera/issues/110)
+   1. [Bob User Interface (v2): UI Control PTZ to Fisheye Manual Calibration](https://github.com/bobcamera/bobcamera/issues/106)
+   1. [Bob User Interface (v2): UI Control PTZ to Fisheye Calibration](https://github.com/bobcamera/bobcamera/issues/105)
+   1. [Bob User Interface (v2): UI Control PTZ from Fisheye Image onclick](https://github.com/bobcamera/bobcamera/issues/104)
+   1. [Bob User Interface (v2): UI Control PTZ](https://github.com/bobcamera/bobcamera/issues/103)
+   1. [Bob_Motioncontrol (v2): Creation of a Reachability test and trajectory selector for centering](https://github.com/bobcamera/bobcamera/issues/100)
 3. Classification
    1. Identify targets to exclude or ignore
 4. Additional sensors

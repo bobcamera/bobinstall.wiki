@@ -1,6 +1,6 @@
 ### BOB Roadmap (only as a guide or suggestion for the moment) 
 
-#### This should definitely be viewed as a tentative start of this subject, is very much work in progress and in no way definitive at all.
+#### This should definitely be viewed as a list and not in any specific order, its very much work in progress and in no way definitive at all.
 
 #### Software
 
@@ -18,3 +18,5 @@
    1. Zoom in while continuing to keep target centered
 3. Classification
    1. Identify targets to exclude or ignore
+4. Additional sensors
+   1. GPS

@@ -7,7 +7,10 @@
 ![bob_camera_profile_facebook_square](https://github.com/bobcamera/bobinstall/assets/33353907/3e032ecb-4d90-41ae-94ef-93fec89d08cd)
 
 ## Discord
+### Overlay
 ![BoB_frame_for_discord_ID](https://github.com/bobcamera/bobinstall/assets/33353907/ca9b7235-2e63-4ddc-bb30-e813798c65c8)
+### Full
+![BoB_discord_logo_full_head](https://github.com/bobcamera/bobinstall/assets/33353907/7c1eb6cf-de7b-4e26-a773-0b8954c52d41)
 
 ## Simple Backgrounds
 ### 1

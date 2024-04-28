@@ -1,5 +1,3 @@
-# The BOB FAQ Page
-
 ### 1) What is BOB?
 BOB Universal Object tracker is an open-source object detection and tracking program optimized for the detection and recording of airborne objects. It was designed by a dedicated team of programmers and technical professionals whose goal is to facilitate the scientific study of unidentified aerial phenomenon (UAP) by providing academics and non-academics alike with tools needed for research.
 

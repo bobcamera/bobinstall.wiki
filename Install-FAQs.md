@@ -1,2 +1,2 @@
-### 1) Where are those test recordings the YouTube videos refer to?
-If you are looking for the test recording when you run BOB, please ensure when you run ```./run.sh``` you select option "t" for test. The Default mode will map your recordings folder from the Bob container into the Web container whereas with the Test option, this is volume mapping is skipped.
+### 1) I can't find those test recordings the YouTube videos refer to?
+If you are looking for the test recording when you run BOB, please ensure when you run ```./run.sh``` you select option "t" for Test. Default mode will map your recordings folder from the Bob container into the Web container whereas with the Test option, this volume mapping is skipped.

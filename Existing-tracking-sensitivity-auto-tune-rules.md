@@ -6,9 +6,8 @@
 4. Lower sensitivity immediately if we have bimodal cloud cover and cloud cover is between 10% and 90%
 5. Increase sensitivity after a number of iterations, currently set to 5
 
-## Ideas for Future
+## Future ideas
 
-Auto tune 
 - Could make use of the Cloud velocity map from HSV color space
   - Why? Low broken fast moving cloud is problematic. But high broken slow cloud is not. So switching sensitivity based on bimodal solely can be overly cautious
   - We could look at building cloud velocity into the rule set for setting the sensitivity

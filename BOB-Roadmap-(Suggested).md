@@ -5,6 +5,8 @@
 #### Software
 
 1. Multi Camera Support
+   1. Code refactor i.e. move domain logic into a lib
+   1. Performance improvements
    1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
 2. PTZ
    1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)

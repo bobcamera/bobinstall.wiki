@@ -9,6 +9,7 @@
    1. Performance improvements
    1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
    1. What are the thoughts on Stereo Vision?
+   1. Consider giving the end user the choice of recording the original video after privacy mask is applied, or the video with the bounding boxes on it.
 2. PTZ
    1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)
    1. [PTZ Centering Feature (v2): Indicate Selected Track on Fisheye Frame](https://github.com/bobcamera/bobcamera/issues/110)

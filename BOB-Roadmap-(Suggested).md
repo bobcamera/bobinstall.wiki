@@ -8,6 +8,7 @@
    1. Code refactor i.e. move domain logic into a lib
    1. Performance improvements
    1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
+   1. What are the thoughts on Stereo Vision?
 2. PTZ
    1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)
    1. [PTZ Centering Feature (v2): Indicate Selected Track on Fisheye Frame](https://github.com/bobcamera/bobcamera/issues/110)

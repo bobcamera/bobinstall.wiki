@@ -10,7 +10,9 @@
    1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
    1. What are the thoughts on Stereo Vision?
    1. Consider giving the end user the choice of recording the original video after privacy mask is applied, or the video with the bounding boxes on it.
-2. PTZ
+2. ARM Support
+   1. Currently we do not support ARM, this should be a simple build config change but we would need test resource to confirm this.
+3. PTZ
    1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)
    1. [PTZ Centering Feature (v2): Indicate Selected Track on Fisheye Frame](https://github.com/bobcamera/bobcamera/issues/110)
    1. [Bob User Interface (v2): UI Control PTZ to Fisheye Manual Calibration](https://github.com/bobcamera/bobcamera/issues/106)
@@ -18,8 +20,8 @@
    1. [Bob User Interface (v2): UI Control PTZ from Fisheye Image onclick](https://github.com/bobcamera/bobcamera/issues/104)
    1. [Bob User Interface (v2): UI Control PTZ](https://github.com/bobcamera/bobcamera/issues/103)
    1. [Bob_Motioncontrol (v2): Creation of a Reachability test and trajectory selector for centering](https://github.com/bobcamera/bobcamera/issues/100)
-3. [Classification](https://github.com/bobcamera/bobcamera/issues/37)
+4. [Classification](https://github.com/bobcamera/bobcamera/issues/37)
    1. Identify targets to exclude or ignore
-4. Additional sensors
+5. Additional sensors
    1. GPS
    1. Magnetometer

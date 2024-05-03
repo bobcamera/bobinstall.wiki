@@ -6,7 +6,7 @@
 
 1. Performance
    1. Code refactor i.e. move domain logic into a lib
-   1. Node performance improvements
+   1. Node performance improvements mainly with large chunks of data i.e. images
 1. Multi Camera Support
    1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
    1. What are the thoughts on Stereo Vision?

@@ -15,7 +15,7 @@ I would always suggest going with the **d(efault)** option, unless you have no i
 
 ### Test
   - It loads and runs the BOB, Web and RStudio containers. 
-  - It does not take it configuration from the .env config file.
+  - It does **NOT** take it configuration from the .env config file.
   - The test option runs a "well know configuration" as it does not depend on any variables defined in the .env file. 
   - **NOTE:** This mode's purpose is to test the software stack and also if you want to run BOB just to test it out. It loads the test videos into the Web GUI so you can explore the features available, look at the heatmaps, try and see how you would inspect a recording etc. 
   - If you are not able to run Bob and think that there is something wrong with your install, try test mode, if that works then its very likely you only have an issue in your .env config file so double check that. 

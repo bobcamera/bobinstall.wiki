@@ -9,7 +9,7 @@
 
 ### 3) Which run mode should I pick from the following list of options "d(efault), e(xcl rstudio), t(est) or h(eadless)" when running Bob?
 
-(Please see)[https://github.com/bobcamera/bobinstall/wiki/Running-modes-%E2%80%90-d(efault),-e(xcl-rstudio),-t(est)-or-h(eadless)]
+[Please see](https://github.com/bobcamera/bobinstall/wiki/Running-modes-%E2%80%90-d(efault),-e(xcl-rstudio),-t(est)-or-h(eadless))
 
 - I would always suggest going with the **d(efault)** option, unless you have no interested in using RStudio, then go with **e(xcl rstudio)**.
    - **Default** - This is the suggested option. 

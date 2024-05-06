@@ -7,7 +7,7 @@
 
 - Does your password contain one or more "@" symbols by chance? There is a known issue with user passwords containing @. We're working to fix this in future versions, but please consider using other special characters for the time being. There is a multitude to choose from.
 
-### 3) Which run option should I pick from the following (d(efault), e(xcl rstudio), t(est) or h(eadless)) when I want to run Bob?
+### 3) Which run mode should I pick from the following list of options (d(efault), e(xcl rstudio), t(est) or h(eadless)) when running Bob?
 
 - I would always suggest going with the default **d** option, unless you have no interested in using rstudio, then go with **e**.
 - Below are short descriptions for each running mode:

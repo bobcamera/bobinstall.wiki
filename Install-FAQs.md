@@ -9,8 +9,8 @@
 
 ### 3) Which run mode should I pick from the following list of options (d(efault), e(xcl rstudio), t(est) or h(eadless)) when running Bob?
 
-- I would always suggest going with the default **d** option, unless you have no interested in using rstudio, then go with **e**.
-- Below are short descriptions for each running mode:
+- I would always suggest going with the **d(efault)** option, unless you have no interested in using RStudio, then go with **e(xcl rstudio)**.
+- Below is a list of descriptions covering each running mode:
    - **Default** - This is the suggested option. It loads all the ROS2 nodes required for the application to be used via the Web Gui as well as RStudio.     
    - **Excl RStudio** - This does not load the RStudio container, so RSudio will not be available. The RStudio container is rather large so if you are running on a system where space is an issue, or you have no desire to do data analysis on the recordings using RStudio, then pick this option.
    - **Test** - The test option runs a set of well know configurations as it does not depend on any variables defined in the .env file. Its purpose is to test the software stack and also if you want to run BOB just to test it out, this is the option for you. It loads the test videos into the Web GUI so you can explore the features available, look at the heatmaps, try and see how you would inspect a recording etc. If you are not able to run Bob and think that there is something wrong with your install, try test mode, if that works then its very likely you only have an issue in your .env config file so double check that. 

@@ -11,15 +11,16 @@
 
 - I would always suggest going with the **d(efault)** option, unless you have no interested in using RStudio, then go with **e(xcl rstudio)**.
    - **Default** - This is the suggested option. 
+It loads and runs the BOB, Web and RStudio containers.
 It loads all the ROS2 nodes required for the application to be used via the Web Gui as well as RStudio. 
 It takes it configuration from the .env config file.
-   - **Excl RStudio** - This does not load the RStudio container, RSudio will not be available. The RStudio container is rather large so if you are running on a system where space is an issue, or you have no desire to do data analysis on the recordings using RStudio, then pick this option. 
+   - **Excl RStudio** - It loads and runs the BOB and Web containers. This does not load the RStudio container, RSudio will not be available. The RStudio container is rather large so if you are running on a system where space is an issue, or you have no desire to do data analysis on the recordings using RStudio, then pick this option. 
 It takes it configuration from the .env config file.
-   - **Test** - The test option runs a "well know configuration" as it does not depend on any variables defined in the .env file. 
+   - **Test** - It loads and runs the BOB, Web and RStudio containers. The test option runs a "well know configuration" as it does not depend on any variables defined in the .env file. 
 Its purpose is to test the software stack and also if you want to run BOB just to test it out, this is the option for you. It loads the test videos into the Web GUI so you can explore the features available, look at the heatmaps, try and see how you would inspect a recording etc. 
 If you are not able to run Bob and think that there is something wrong with your install, try test mode, if that works then its very likely you only have an issue in your .env config file so double check that. 
 It does not take it configuration from the .env config file.
-   - **Headless** - This is an experimental mode of running. It does not load any of the nodes that support or are required by the Web Gui. It is only suitable if all you want is the recording output folders. 
+   - **Headless** - It loads and runs the BOB container only. This is an experimental mode of running. It does not load any of the nodes that support or are required by the Web Gui. It is only suitable if all you want is the recording output folders. 
 It does expect that you have already defined both a detection and privacy mask as you are not able to define either it when running in this mode as the Web Gui is not available. 
 It takes it configuration from the .env config file.
 

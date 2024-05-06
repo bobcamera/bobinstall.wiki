@@ -49,4 +49,4 @@ Slow down Turbo, it’s just not that easy. Bringing a highly refined, consumer-
 Indeed, we have. Some of us have used UFODAP’s system in the past, and the majority of us worked as developers for SkyHub/Sky360 until recently. We had our own ideas, so we decided to branch out on our own. We don’t advocate for one system/approach over another, and it is not our intention to compete with anyone. Quite to the contrary. If we can facilitate the progress of other UAP research projects in any way we will. That is our guiding principle [(see #1 at the top of the FAQ)](https://github.com/bobcamera/bobinstall/wiki/_new#1-what-is-bob).
 
 ### 15) Other FAQs
-[Install-FAQs](https://github.com/bobcamera/bobinstall/wiki/Install-FAQs)
+If you run into an issue while trying to get up and running, please take a look at the [Install-FAQs](https://github.com/bobcamera/bobinstall/wiki/Install-FAQs).

@@ -21,7 +21,7 @@ Note the following addition.
 ```
 This should be added to the "docker-compose.yaml" file located in the docker folder if you launch using the default option.
 
-Your .env file should be updated to use the "'usb'" source and then the camera id needs to point to the the same camera index as your device pointer i.e. /dev/video"index". This page points to usb camera index **0** as an example.
+Your .env file should be updated to use the "'usb'" source and then the camera id needs to point to the the same camera index as your device pointer i.e. /dev/video"index". This page points to usb camera with index **0** as an example.
 ```
 BOB_SOURCE="'usb'"
 BOB_CAMERA_ID=0

@@ -2,7 +2,7 @@
 
 Even though we do not currently advertise or really support USB cameras, BOB will work with a USB camera if that is all you have. I think this also mainly applies to Linux, its not something anyone has tried on Windows. It will be up to you to get your USB camera working on Linux but once its working and you can reference it as a device i.e. /dev/video0 you should be able to get it running in Bob.
 
-This page will use usb camera with index **0** as an example.
+This page will point to usb camera with index **0** as an example.
 
 You will need to map the device into the bob container using the device syntax below: 
 ```

@@ -11,6 +11,6 @@
 
 - Does your password contain one or more "@" symbols by chance? There is a known issue with user passwords containing @. We're working to fix this in future versions, but please consider using other special characters for the time being. There is a multitude to choose from.
 
-### 4) Does Bob support USB cameras?
+### 4) Will BOB work with a USB camera?
 
-- Please see [Does BOB work with USB cameras?](https://github.com/bobcamera/bobinstall/wiki/Does-BOB-work-with-USB-cameras%3F)
+- Please see [Will BOB work with a USB camera?](https://github.com/bobcamera/bobinstall/wiki/Will-BOB-work-with-a-USB-camera%3F)

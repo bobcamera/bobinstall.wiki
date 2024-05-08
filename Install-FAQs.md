@@ -1,6 +1,6 @@
 ### 1) Which run mode should I pick from the following list of options "d(efault), e(xcl rstudio), t(est) or h(eadless)" when running Bob?
 
-- [Please see BOB Running Modes](https://github.com/bobcamera/bobinstall/wiki/BOB-Running-Modes)
+- Please see [BOB Running Modes](https://github.com/bobcamera/bobinstall/wiki/BOB-Running-Modes)
 
 ### 2) I can't find those test recordings the YouTube videos refer to?
 
@@ -11,3 +11,6 @@
 
 - Does your password contain one or more "@" symbols by chance? There is a known issue with user passwords containing @. We're working to fix this in future versions, but please consider using other special characters for the time being. There is a multitude to choose from.
 
+### 4) Does Bob support USB cameras?
+
+- Please see [Does BOB work with USB cameras?](https://github.com/bobcamera/bobinstall/wiki/Does-BOB-work-with-USB-cameras%3F)

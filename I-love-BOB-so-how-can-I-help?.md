@@ -1,8 +1,8 @@
-### First of all, thanks, we really appreciate the fact that you would even consider helping us move this project forward.
+#### First of all, thanks, we really appreciate the fact that you would even consider helping us move this project forward.
 
-### Secondly we are very open to taking Pull Requests and thanks in advance. 
+#### Secondly we are very open to taking Pull Requests and thanks in advance. 
 
-### Thirdly, some more info.
+#### Thirdly, some more info.
 
 BOB is written using a combination of Python and C++ and runs on the ROS2 platform. As you can imagine, there is quite a bit of Computer Vision stuff in there so we use Open CV quite heavily. We have a Web Gui (which could really do with a rewrite but it works) using Php and various JS libraries. Its run using Docker Compose so Docker is used quite a bit as well.
 

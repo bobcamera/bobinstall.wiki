@@ -1,3 +1,5 @@
+## Technically
+
 #### First of all, thanks, we really appreciate the fact that you would even consider helping us move this project forward.
 
 #### Secondly we are very open to taking Pull Requests and thanks in advance. 
@@ -21,3 +23,7 @@ We are always on the lookout for:
 We very much look forward to hearing from you.
 
 Thanks in advance.
+
+## Financially
+
+If you are really interested in financially supporting BOB, please email us on: **uapbob at gmail dot com**

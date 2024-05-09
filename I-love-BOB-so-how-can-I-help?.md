@@ -26,4 +26,4 @@ Thanks in advance.
 
 ## Financially
 
-If you are interested in financially supporting BOB allowing us to work on this fulltime, please email us on: **uapbob at gmail dot com** with your thoughts.
+If you are interested in allowing us to work on BOB fulltime, please email us on: **uapbob at gmail dot com** with your thoughts.

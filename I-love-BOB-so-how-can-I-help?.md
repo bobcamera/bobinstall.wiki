@@ -16,7 +16,7 @@ If you are seriously interested in helping on a more long term basis, feel free 
 
 We are always on the lookout for:
 - Full stack developers
-- Object classification, computer vision developers
+- Object classification, machine learning, computer vision developers
 - Robotic engineers
 - Anyone who could help with documentation
 

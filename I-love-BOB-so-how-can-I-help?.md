@@ -15,7 +15,7 @@ BOB was created and is maintained by a group of volunteers who all have full tim
 If you are seriously interested in helping on a more long term basis, feel free to email us on: **uapbob at gmail dot com**. It would benefit massively if you could include your LinkedIn profile as well and maybe a short description as to why you would like to help with Bob and in what capacity.
 
 We are always on the lookout for:
-- Full stack web developers
+- Full stack developers
 - Object classification, computer vision developers
 - Robotic engineers
 - Anyone who could help with documentation

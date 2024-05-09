@@ -10,7 +10,7 @@ BOB is written using a combination of Python and C++ and runs on the ROS2 platfo
 
 We have a [suggested roadmap](https://github.com/bobcamera/bobinstall/wiki/BOB-Roadmap-(Suggested)) which might be worth taking a look at to see if anything on there is of interest to you. There are loads of bugs and feature requests already, its getting busy!
 
-BOB was created and is maintained by a group of volunteers who all have full time jobs, families etc. Some of us can dedicate more time to this project at certain times of the year, myself, I mainly contribute in winter due to weather.
+BOB was created and is maintained by a group of volunteers who all have full time jobs, families etc. Some of us are able to dedicate more time to this project at certain times of the year, myself, I mainly contribute in winter due to weather etc.
 
 If you are seriously interested in helping on a more long term basis, feel free to email us on: **uapbob at gmail dot com**. It would benefit massively if you could include your LinkedIn profile as well and maybe a short description as to why you would like to help with Bob and in what capacity.
 

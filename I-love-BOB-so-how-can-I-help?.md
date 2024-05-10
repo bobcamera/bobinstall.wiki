@@ -6,7 +6,7 @@
 
 #### Thirdly, some more info.
 
-BOB is written using a combination of Python and C++ and runs on the ROS2 platform. As you can imagine, there is quite a bit of Computer Vision stuff in there so we use Open CV quite heavily. We have a Web Gui (which could really do with a rewrite but it works) using Php and various JS libraries. Its run using Docker Compose so Docker is used quite a bit as well.
+BOB is written using a combination of Python and C++ and runs on the [ROS2 platform](https://docs.ros.org/en/iron/Tutorials.html). As you can imagine, there is quite a bit of Computer Vision stuff in there so we use Open CV quite heavily. We have a Web Gui (which could really do with a rewrite but it works) using Php and various JS libraries. Its run using Docker Compose so Docker is used quite a bit as well.
 
 We have a [suggested roadmap](https://github.com/bobcamera/bobinstall/wiki/BOB-Roadmap-(Suggested)) which might be worth taking a look at to see if anything on there is of interest to you. There are loads of bugs and feature requests already, its getting busy!
 

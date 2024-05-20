@@ -11,7 +11,7 @@
    1. Multi Camera Support
       1. [Support multiple AllSky cameras](https://github.com/bobcamera/bobcamera/issues/169)
       1. What are the thoughts on Stereo Vision?
-      1. Consider giving the end user the choice of recording the original video after privacy mask is applied, or the video with the bounding boxes on it. **We can do this, we have to honour the privacy mask. If there is a privacy mask set then that will be applied at origin.**
+      1. Consider giving the end user the choice of recording the original video after privacy mask is applied, or the video with the bounding boxes on it. **We can't do this, we have to honour the privacy mask if it exists. If there is a privacy mask set then it will be applied at origin, no exceptions.**
    1. Config refactor
       1. Better approach to configuration
    1. ARM Architecture Support

@@ -4,8 +4,14 @@ Run the following command line commands from the bobinstall folder.
 
 Take a backup of the demo docker compose file
 ```
-cp ./docker/docker-compose-demo.yaml ./docker/docker-compose-demo.bak
+mv ./docker/docker-compose-demo.yaml ./docker/docker-compose-demo.bak
 ```
+
+Copy your docker compose file to the demo compose file
+```
+cp ./docker/docker-compose.yaml ./docker/docker-compose-demo.yaml
+```
+
 
 Edit the docker-compose-demo.yaml file using GEdit 
 ```

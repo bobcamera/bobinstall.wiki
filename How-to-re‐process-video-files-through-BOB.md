@@ -2,16 +2,10 @@ There might very well be a requirement to run existing video files through BOB, 
 
 Run the following command line commands from the bobinstall folder.
 
-Take a backup of the demo docker compose file
+Take a backup of the docker compose file
 ```
-mv ./docker/docker-compose-demo.yaml ./docker/docker-compose-demo.bak
+cp ./docker/docker-compose.yaml ./docker/docker-compose.bak
 ```
-
-Copy your docker compose file to the demo compose file
-```
-cp ./docker/docker-compose.yaml ./docker/docker-compose-demo.yaml
-```
-
 
 Edit the docker-compose-demo.yaml file using GEdit 
 ```

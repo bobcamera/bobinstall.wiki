@@ -74,3 +74,7 @@ rm -f ./.env
 ```
 cp ./.env.bak ./.env
 ```
+5. Remove the videos folder with all the videos (optional):
+```
+rm -rf ./videos
+```

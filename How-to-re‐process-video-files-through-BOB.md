@@ -14,7 +14,7 @@ cp ./docker/docker-compose.yaml ./docker/docker-compose.bak
 cp ./.env ./.env.bak
 ```
 
-3. Edit the docker-compose-demo.yaml file using GEdit 
+3. Edit the docker-compose.yaml file using GEdit 
 ```
 gedit ./docker/docker-compose.yaml
 ```

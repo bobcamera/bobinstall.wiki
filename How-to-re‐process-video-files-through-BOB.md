@@ -11,4 +11,7 @@ Edit the docker-compose-demo.yaml file using GEdit
 ```
 gedit ./docker/docker-compose-demo.yaml
 ```
-
+Add the following entry to line 36. Please ensuring you match the spacing indentation (- need to line up) yaml can be a little fiddly regarding this.
+```
+      - ${PWD}/assets/:/workspaces/bobcamera/src/ros2/assets/
+```

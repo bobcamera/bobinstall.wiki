@@ -58,7 +58,7 @@ BOB_VIDEOS="/workspaces/bobcamera/videos/video1.mp4;/workspaces/bobcamera/videos
 
 #### When you are done to reset your environment do the following:
 
-1. Remove the changed docker compose file:
+1. Delete the changed docker compose file:
 ```
 rm -f ./docker/docker-compose.yaml
 ```
@@ -66,7 +66,7 @@ rm -f ./docker/docker-compose.yaml
 ```
 cp ./docker/docker-compose.bak ./docker/docker-compose.yaml
 ```
-3. Remove the changed .env file:
+3. Delete the changed .env file:
 ```
 rm -f ./.env
 ```
@@ -74,7 +74,7 @@ rm -f ./.env
 ```
 cp ./.env.bak ./.env
 ```
-5. Remove the videos folder with all the videos (optional):
+5. Delete the videos folder with all the videos (optional):
 ```
 rm -rf ./videos
 ```

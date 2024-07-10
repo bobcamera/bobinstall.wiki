@@ -1,4 +1,4 @@
-There might very well be a requirement to run existing video files through BOB, this wiki article has been written to try and help with this. It assumes you have already cloned the bobinstall repo and that you are running on Ubuntu.
+There might very well be a requirement to run existing video files through BOB, this wiki article has been written to try and help with this. It assumes you have already cloned the bobinstall repository and that you are running on Ubuntu.
 
 Run the following command line commands from the bobinstall folder.
 
@@ -7,12 +7,17 @@ Take a backup of the docker compose file
 cp ./docker/docker-compose.yaml ./docker/docker-compose.bak
 ```
 
+Take a backup of your .env file
+```
+cp ./.env ./.env.bak
+```
+
 Edit the docker-compose-demo.yaml file using GEdit 
 ```
 gedit ./docker/docker-compose.yaml
 ```
 
-Add the following entry to line 36. Please ensuring you match the spacing indentation (- need to line up) yaml can be a little fiddly regarding this.
+Add the following entry to line 40. Please ensuring you match the spacing indentation (- needs to line up) yaml can be a little fiddly regarding this.
 ```
       - ${PWD}/videos/:/workspaces/bobcamera/videos/
 ```
@@ -32,8 +37,34 @@ Update the ***BOB_VIDEOS*** to point to your video:
 ```
 BOB_VIDEOS="/workspaces/bobcamera/videos/video1.mp4"
 ```
+
 The ***BOB_VIDEOS*** list is delimited by ***;*** so if you have 2 videos it would look something like this:
 ```
 BOB_VIDEOS="/workspaces/bobcamera/videos/video1.mp4;/workspaces/bobcamera/videos/video2.mp4"
 ```
+
+Run Bob and select either the d or e option
+```
+./run.sh
+```
+
+When you are done to reset your environment do the following:
+
+Remove the changed docker compose file:
+```
+rm -f ./docker/docker-compose.yaml
+```
+Restore the backup docker compose file:
+```
+cp ./docker/docker-compose.bak ./docker/docker-compose.yaml
+```
+Remove the changed .env file:
+```
+rm -f ./.env
+```
+Restore the backup docker compose file:
+```
+cp ./.env.bak ./.env
+```
+
 

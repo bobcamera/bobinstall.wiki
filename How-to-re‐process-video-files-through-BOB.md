@@ -1,10 +1,8 @@
-# How to re‐process video files through BOB
-
 There might very well be a requirement to run existing video files through BOB, this wiki article has been written to try and help with this. It assumes you have already cloned the bobinstall repository and that you are running on Ubuntu.
 
 Run the following command line commands from the bobinstall folder.
 
-## Changes needed for video re-processing
+### Changes needed for video re-processing
 
 1. Take a backup of the docker compose file
 ```
@@ -51,9 +49,9 @@ BOB_VIDEOS="/workspaces/bobcamera/videos/video1.mp4;/workspaces/bobcamera/videos
 ./run.sh
 ```
 
-## Rollback
+### Rollback
 
-### When you are done to reset your environment do the following:
+#### When you are done to reset your environment do the following:
 
 1. Remove the changed docker compose file:
 ```

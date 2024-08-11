@@ -16,6 +16,8 @@
       1. Better approach to configuration
    1. ARM Architecture Support
       1. Currently we do not support ARM, this should be a simple build config change but we would need test resource to confirm this.
+   1. Hardware Acceleration Support
+      1. We are going to provide GPU (Nvidia) support for some of the more process intensive operations.
 3. PTZ (Onvif)
    1. [PTZ Centering Feature (v2): Manual Selection of Track for Centering](https://github.com/bobcamera/bobcamera/issues/111)
    1. [PTZ Centering Feature (v2): Indicate Selected Track on Fisheye Frame](https://github.com/bobcamera/bobcamera/issues/110)

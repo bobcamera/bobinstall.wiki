@@ -1,4 +1,4 @@
-### After a vanilla (Ubuntu) install do the following to install the required Nvidia drivers if you have an Nvidia GPU and want to use that.
+## After a vanilla (Ubuntu) install do the following to install the required Nvidia drivers if you have an Nvidia GPU and want to use that.
 
 ```
 sudo apt update && sudo apt upgrade && sudo apt install curl
@@ -39,6 +39,8 @@ sudo reboot
 ```
 nvidia-smi
 ```
+
+## You will need the following steps if you want to run Bob and have it use CUDA.
 
 ### Docker
 ```
